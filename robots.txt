@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kyleboss220-ship-it.github.io/the-round/sitemap.xml
