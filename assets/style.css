@@ -77,7 +77,7 @@ body > header { padding-top: env(safe-area-inset-top); }
 .live[data-stage="circle"] .circle a { transform: none; transition: transform .7s cubic-bezier(.2, 1.35, .4, 1) calc(var(--i) * 70ms + .1s); }
 .live[data-stage="circle"] .circle .track { stroke-dashoffset: 0; transition: stroke-dashoffset 1.3s ease-out; }
 .live[data-stage="circle"] .hub { opacity: 1; transition: opacity .6s ease .75s; }
-.ring { position: relative; }
+.ring { position: relative; container-type: inline-size; }
 .circle { width: 100%; height: auto; overflow: visible; }
 .circle .track { fill: none; stroke: var(--rule); stroke-width: 1.5; }
 .circle a { text-decoration: none; }
@@ -90,11 +90,11 @@ body > header { padding-top: env(safe-area-inset-top); }
 .circle a:focus-visible { outline: none; }
 .circle a:focus-visible .seat { stroke: var(--ink); stroke-width: 4; }
 .hub { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; pointer-events: none; padding: 21%; }
-.hub b { font: 850 clamp(1.25rem, 2.6vw, 2.6rem)/1.05 var(--display); letter-spacing: -.01em; text-wrap: balance; }
+.hub b { font: 850 clamp(1.1rem, 5.4cqw, 2.6rem)/1.05 var(--display); letter-spacing: -.01em; text-wrap: balance; }
 .hub span { font-size: 1rem; color: var(--quiet); margin-top: .4rem; }
 .faces { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin-top: .9rem; }
 .faces:empty { display: none; }
-.faces img { width: clamp(2.4rem, 4.4vw, 4rem); aspect-ratio: 1; border-radius: 50%; object-fit: cover; object-position: 50% 25%; border: 2.5px solid var(--sheet); animation: pop .45s cubic-bezier(.2, 1.4, .4, 1) backwards; animation-delay: calc(var(--i) * 45ms); }
+.faces img { width: clamp(1.9rem, 8cqw, 4rem); aspect-ratio: 1; border-radius: 50%; object-fit: cover; object-position: 50% 25%; border: 2.5px solid var(--sheet); animation: pop .45s cubic-bezier(.2, 1.4, .4, 1) backwards; animation-delay: calc(var(--i) * 45ms); }
 @keyframes pop { from { transform: scale(0); } }
 
 /* ---------- faces in seats ---------- */
