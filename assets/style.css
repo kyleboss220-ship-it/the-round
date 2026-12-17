@@ -252,3 +252,17 @@ th { font-weight: 400; color: var(--quiet); } tbody tr { border-top: 1px solid v
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
 @media print { .top nav, .turnpage, .foot nav, canvas { display: none; } body { background: #fff; } }
+/* ---------- the founder lists ---------- */
+.month h2 a { text-decoration: none; } .month h2 a:hover { color: var(--ink); }
+.roster .plain h1 { font-size: clamp(3rem, 10.4vw, 13.5rem); overflow-wrap: break-word; }
+.roster .band .book { padding-bottom: clamp(3rem, 5vw, 5.5rem); }
+.roster .line + .turn { margin-top: clamp(3.5rem, 6vw, 6.5rem); }
+.folk { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 27rem), 1fr)); gap: 0 clamp(2rem, 4vw, 5rem); }
+.folk li { border-bottom: 1.5px solid var(--rule); }
+.one { display: flex; gap: 1.5rem; align-items: center; height: 100%; padding: 1.5rem .4rem; text-decoration: none; } .one:hover { color: inherit; }
+.one .pics { display: flex; flex: none; } .one .seat-of { width: 6.25rem; } .one .seat-of + .seat-of { margin-left: -2.1rem; }
+.one .about { display: grid; gap: .3rem; min-width: 0; line-height: 1.45; } .one .co { font-weight: 600; }
+.one .ti { font: 850 clamp(1.35rem, 1.75vw, 2rem)/1.06 var(--display); text-wrap: balance; } .one:hover .ti { color: var(--deep); }
+.one .fi { color: var(--quiet); font-size: .9375rem; } .one .new i { font-style: normal; color: var(--quiet); } .one:hover .badge { transform: scale(1.14) rotate(-6deg); }
+.turns a { display: contents; text-decoration: none; } .turns a:hover .com { color: var(--deep); text-decoration: underline; }
+@media (max-width: 46rem) { .top nav { font-size: .875rem; gap: .5rem .8rem; } .one { gap: 1.1rem; align-items: flex-start; } .one .seat-of { width: 5.25rem; } .one .seat-of + .seat-of { margin-left: -3.4rem; } }
